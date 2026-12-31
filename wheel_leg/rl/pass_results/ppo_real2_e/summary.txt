@@ -1,0 +1,10 @@
+ckpt_39999936        falls+skid    0  score 0.54  shake: stand   9, drive  19, turn  16, recorded 11  PASS
+ckpt_34999944        falls+skid    0  score 0.55  shake: stand  10, drive  19, turn  16, recorded 11  PASS
+ckpt_24999960        falls+skid    0  score 0.57  shake: stand  11, drive  18, turn  17, recorded 11  PASS
+ckpt_44999928        falls+skid    0  score 0.57  shake: stand   9, drive  21, turn  17, recorded 12  PASS
+ckpt_29999952        falls+skid    0  score 0.57  shake: stand  10, drive  20, turn  17, recorded 12  PASS
+ckpt_49999920        falls+skid    0  score 0.58  shake: stand  10, drive  20, turn  16, recorded 12  PASS
+ckpt_54999912        falls+skid    0  score 0.58  shake: stand  10, drive  20, turn  19, recorded 12  PASS
+ckpt_59999904        falls+skid    0  score 0.62  shake: stand  10, drive  22, turn  21, recorded 13  
+final                falls+skid    0  score 0.63  shake: stand  10, drive  22, turn  21, recorded 13  
+best: ckpt_39999936 -> runs/ppo_real2_e/best_policy.npz

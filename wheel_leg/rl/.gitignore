@@ -1,0 +1,13 @@
+# Training outputs: keep each run's policy, settings, training curve and evaluation; leave out what is bulky or
+# can be regenerated (checkpoints, full models, logs, smoke tests, the short learning-demo run).
+runs/*/checkpoints/
+runs/*/model.zip
+runs/*/vecnormalize.pkl
+runs/*/train.log
+runs/*/demo_dr.mp4
+runs/ppo_v2_*/progress.csv
+runs/ppo_v2_*/demo.mp4
+runs/smoke*/
+runs/ppo_v3_early/
+__pycache__/
+.DS_Store

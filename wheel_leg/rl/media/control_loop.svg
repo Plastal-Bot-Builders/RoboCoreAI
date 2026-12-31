@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <title>The control loop on the RoboCore V2 controller, every 10 ms</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#52514e"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="420" rx="16" fill="#fcfcfb" stroke="#e1e0d9"/>
+  <text x="28" y="40" font-size="20" font-weight="700" fill="#0b0b0b">One decision every 10 ms</text>
+  <text x="28" y="64" font-size="13" fill="#52514e">What the controller does 100 times a second. Training simulates exactly this, including the noise, delays and limits.</text>
+
+  <!-- sensors -->
+  <rect x="28" y="96" width="196" height="196" rx="12" fill="#ffffff" stroke="#c3c2b7"/>
+  <text x="44" y="124" font-size="14" font-weight="700" fill="#0b0b0b">Sensors</text>
+  <text x="44" y="150" font-size="12" fill="#52514e">LSM6DSOX motion sensor</text>
+  <text x="44" y="167" font-size="11" fill="#898781">tilt (gravity direction) + gyro</text>
+  <text x="44" y="192" font-size="12" fill="#52514e">Wheel encoders</text>
+  <text x="44" y="209" font-size="11" fill="#898781">≈585 counts per wheel turn</text>
+  <text x="44" y="234" font-size="12" fill="#52514e">Commands</text>
+  <text x="44" y="251" font-size="11" fill="#898781">speed, turn rate, height</text>
+  <text x="44" y="268" font-size="11" fill="#898781">(from the app or IDE)</text>
+
+  <!-- firmware in -->
+  <rect x="250" y="96" width="200" height="196" rx="12" fill="#ffffff" stroke="#c3c2b7"/>
+  <text x="266" y="124" font-size="14" font-weight="700" fill="#0b0b0b">Firmware: inputs</text>
+  <text x="266" y="150" font-size="12" fill="#52514e">wheel speeds from encoders</text>
+  <text x="266" y="172" font-size="12" fill="#52514e">travel + heading integrators</text>
+  <text x="266" y="194" font-size="12" fill="#52514e">ramped commands</text>
+  <text x="266" y="216" font-size="12" fill="#52514e">last hip + motor commands</text>
+  <text x="266" y="244" font-size="11" fill="#898781">19 numbers per frame,</text>
+  <text x="266" y="261" font-size="11" fill="#898781">last 5 frames → 95 inputs</text>
+
+  <!-- network -->
+  <rect x="476" y="96" width="196" height="196" rx="12" fill="#eef4fc" stroke="#2a78d6" stroke-width="1.5"/>
+  <text x="574" y="124" font-size="14" font-weight="700" fill="#0b0b0b" text-anchor="middle">Learned policy</text>
+  <text x="574" y="146" font-size="12" fill="#52514e" text-anchor="middle">95 → 64 → 64 → 4</text>
+  <!-- tiny network drawing -->
+  <g stroke="#9ec5f4" stroke-width="0.8">
+    <line x1="514" y1="170" x2="556" y2="168"/><line x1="514" y1="170" x2="556" y2="196"/><line x1="514" y1="170" x2="556" y2="224"/>
+    <line x1="514" y1="196" x2="556" y2="168"/><line x1="514" y1="196" x2="556" y2="196"/><line x1="514" y1="196" x2="556" y2="224"/>
+    <line x1="514" y1="222" x2="556" y2="168"/><line x1="514" y1="222" x2="556" y2="196"/><line x1="514" y1="222" x2="556" y2="224"/>
+    <line x1="514" y1="248" x2="556" y2="196"/><line x1="514" y1="248" x2="556" y2="224"/><line x1="514" y1="248" x2="556" y2="252"/>
+    <line x1="556" y1="168" x2="598" y2="174"/><line x1="556" y1="196" x2="598" y2="200"/><line x1="556" y1="224" x2="598" y2="226"/>
+    <line x1="556" y1="252" x2="598" y2="226"/><line x1="556" y1="168" x2="598" y2="200"/><line x1="556" y1="224" x2="598" y2="252"/>
+    <line x1="598" y1="174" x2="638" y2="188"/><line x1="598" y1="200" x2="638" y2="200"/><line x1="598" y1="226" x2="638" y2="212"/>
+    <line x1="598" y1="252" x2="638" y2="224"/><line x1="598" y1="200" x2="638" y2="224"/><line x1="598" y1="226" x2="638" y2="188"/>
+  </g>
+  <g fill="#2a78d6">
+    <circle cx="514" cy="170" r="5"/><circle cx="514" cy="196" r="5"/><circle cx="514" cy="222" r="5"/><circle cx="514" cy="248" r="5"/>
+    <circle cx="556" cy="168" r="5"/><circle cx="556" cy="196" r="5"/><circle cx="556" cy="224" r="5"/><circle cx="556" cy="252" r="5"/>
+    <circle cx="598" cy="174" r="5"/><circle cx="598" cy="200" r="5"/><circle cx="598" cy="226" r="5"/><circle cx="598" cy="252" r="5"/>
+    <circle cx="638" cy="188" r="5"/><circle cx="638" cy="200" r="5"/><circle cx="638" cy="212" r="5"/><circle cx="638" cy="224" r="5"/>
+  </g>
+  <text x="574" y="278" font-size="11" fill="#898781" text-anchor="middle">10,432 multiply-adds</text>
+
+  <!-- firmware out -->
+  <rect x="698" y="96" width="274" height="196" rx="12" fill="#ffffff" stroke="#c3c2b7"/>
+  <text x="714" y="124" font-size="14" font-weight="700" fill="#0b0b0b">Firmware: outputs</text>
+  <text x="714" y="150" font-size="12" fill="#52514e">2 hip targets</text>
+  <text x="714" y="167" font-size="11" fill="#898781">rate-limited, kept in −38..+38°, 50 Hz servo PWM</text>
+  <text x="714" y="192" font-size="12" fill="#52514e">2 wheel powers (PWM duty)</text>
+  <text x="714" y="209" font-size="11" fill="#898781">smoothed by a low-pass filter (≈11 Hz)</text>
+  <text x="714" y="238" font-size="12" fill="#52514e">→ 2 × MG90S hip servos</text>
+  <text x="714" y="260" font-size="12" fill="#52514e">→ 2 × DG01D-E motors (DRV8411A)</text>
+
+  <!-- arrows across -->
+  <line x1="226" y1="194" x2="247" y2="194" stroke="#52514e" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="452" y1="194" x2="473" y2="194" stroke="#52514e" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="674" y1="194" x2="695" y2="194" stroke="#52514e" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- feedback through the robot -->
+  <path d="M 835 294 L 835 352 L 126 352 L 126 296" fill="none" stroke="#e88729" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="380" y="338" width="240" height="28" rx="14" fill="#fff3e6" stroke="#e88729"/>
+  <text x="500" y="357" font-size="12" fill="#0b0b0b" text-anchor="middle">the robot moves, the sensors see it</text>
+  <text x="28" y="398" font-size="11" fill="#898781">Delays modelled in training: servo commands 10–30 ms (plus the 50 Hz PWM frame), motor commands 1–6 ms. Encoder speed is differenced over 20 ms.</text>
+</svg>

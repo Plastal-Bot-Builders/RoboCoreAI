@@ -1,0 +1,8 @@
+# Python packages for the wheel-leg RL work (Python 3.12 through uv; avoid 3.14 on this Mac).
+#   uv run --no-project --python 3.12 --with-requirements requirements.txt python train.py
+# play.py and the exported numpy policy only need mujoco + numpy.
+mujoco==4.0.0
+numpy>=2.0,<2.6
+gymnasium>=1.0,<2
+stable-baselines3>=2.4,<3
+torch>=2.4

@@ -1,0 +1,22 @@
+{
+ "path": "runs/ppo_v2_a/policy.npz",
+ "layers": [
+  [
+   64,
+   57
+  ],
+  [
+   64,
+   64
+  ],
+  [
+   4,
+   64
+  ]
+ ],
+ "macs": 8000,
+ "max_diff_vs_torch": 5.662441253662109e-07,
+ "steps": 30000000,
+ "minutes": 42.5,
+ "steps_per_s": 11765
+}

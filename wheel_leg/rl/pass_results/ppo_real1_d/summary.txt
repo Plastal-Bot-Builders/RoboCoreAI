@@ -1,0 +1,22 @@
+ckpt_84999864          falls+skid    0   AI shake   18.3   firmware   34.3   PASS
+ckpt_74999880          falls+skid    0   AI shake   18.6   firmware   33.9   PASS
+ckpt_64999896          falls+skid    0   AI shake   19.0   firmware   34.3   PASS
+ckpt_129999792         falls+skid    0   AI shake   19.0   firmware   32.9   PASS
+ckpt_99999840          falls+skid    0   AI shake   19.2   firmware   34.1   PASS
+ckpt_109999824         falls+skid    0   AI shake   19.3   firmware   32.9   PASS
+ckpt_94999848          falls+skid    0   AI shake   19.3   firmware   33.9   PASS
+ckpt_114999816         falls+skid    0   AI shake   19.6   firmware   33.9   PASS
+ckpt_59999904          falls+skid    0   AI shake   19.6   firmware   34.4   PASS
+ckpt_69999888          falls+skid    0   AI shake   19.7   firmware   33.5   PASS
+ckpt_79999872          falls+skid    0   AI shake   19.7   firmware   34.3   PASS
+ckpt_149999760         falls+skid    0   AI shake   19.9   firmware   33.7   PASS
+ckpt_134999784         falls+skid    0   AI shake   19.9   firmware   34.6   PASS
+ckpt_89999856          falls+skid    0   AI shake   20.0   firmware   33.3   PASS
+ckpt_104999832         falls+skid    0   AI shake   20.1   firmware   32.9   PASS
+final                  falls+skid    0   AI shake   20.2   firmware   34.1   PASS
+ckpt_54999912          falls+skid    0   AI shake   20.4   firmware   34.4   PASS
+ckpt_119999808         falls+skid    0   AI shake   20.4   firmware   34.4   PASS
+ckpt_124999800         falls+skid    0   AI shake   21.5   firmware   33.3   PASS
+ckpt_139999776         falls+skid    0   AI shake   21.7   firmware   33.3   PASS
+ckpt_144999768         falls+skid    0   AI shake   21.8   firmware   33.3   PASS
+best: ckpt_84999864 -> runs/ppo_real1_d/best_policy.npz
